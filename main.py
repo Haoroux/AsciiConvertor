@@ -18,10 +18,7 @@ gscales = [""" .:-=+*#%@""",
 
 def start_conf():
     convertor_type = int(input("what would you like to convert ? \n 1: your cam \n 2: an image\n"))
-    while convertor_type != 1 or convertor_type !=2:
-        print("Bro... do you know that you don't look smarter by trying to put something other than the choice offered???? SO")
-        convertor_type = int(input("what would you like to convert ? \n 1: your cam \n 2: an image\n"))
-        
+
     wanted_height = int(input("How many lines ?\n")) #wanted mesure/size
     wanted_width = int(input("How many columns ?\n"))
     used_gscale = gscales[int(input("Which gray shade do you want ? \n 1: " + gscales[0] + "\n 2: " + gscales[1] + "\n 3: " + gscales[2] + "\n"))-1]
