@@ -43,5 +43,3 @@ def img_convertor(img,col,lines,gray_scale):
     avg = average_luminosity(gray_image,col,lines)
     result = character_picker(avg, gray_scale)
     render(result)
-
-# img_convertor(img,60,60,gscales[0])
